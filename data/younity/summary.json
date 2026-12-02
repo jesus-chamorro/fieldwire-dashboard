@@ -1,6 +1,6 @@
 {
   "project_name": "Younity",
-  "last_updated": "2026-11-30T23:11:08.010656+00:00",
+  "last_updated": "2026-12-02T07:38:47.269349+00:00",
   "total_tasks": 1179,
   "completed_tasks": 0,
   "in_progress_tasks": 1179,
@@ -19,7 +19,7 @@
       "percent_in_progress": 100.0,
       "percent_touched": 100.0,
       "last_activity": "2026-04-23T13:04:43+00:00",
-      "days_since_activity": 221,
+      "days_since_activity": 222,
       "is_stale": true
     }
   ],
